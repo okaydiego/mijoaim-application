@@ -1,9 +1,0 @@
-{
-  "name": "mijoaim-application",
-  "version": "1.0.0",
-  "private": true,
-  "description": "MIJOAIM recruitment application website with Discord webhook submission",
-  "scripts": { "start": "node server.js" },
-  "dependencies": { "express": "^4.21.2", "express-rate-limit": "^7.5.0" },
-  "engines": { "node": ">=18" }
-}
